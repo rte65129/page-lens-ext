@@ -1,0 +1,157 @@
+:root { color-scheme: light; }
+
+* { box-sizing: border-box; }
+
+body {
+  width: 340px;
+  margin: 0;
+  padding: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #1f1f1f;
+  background: #ffffff;
+}
+
+.app-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.domain {
+  font-size: 11px;
+  color: #57606a;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.hidden { display: none !important; }
+
+.status {
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #fff8c5;
+  border: 1px solid #d4a72c;
+  color: #5c4400;
+  margin-bottom: 10px;
+}
+
+.section { margin-bottom: 12px; }
+
+.section-title {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #57606a;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 10px;
+}
+
+.stat-label { color: #57606a; }
+.stat-value {
+  font-weight: 600;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.btn {
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  border: 1px solid #d0d7de;
+  background: #f6f8fa;
+  color: #1f1f1f;
+  border-radius: 6px;
+  padding: 7px 10px;
+  text-align: left;
+}
+
+.btn:hover { background: #eaeef2; }
+.btn:active { transform: translateY(1px); }
+
+.btn.toggle.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+.btn.toggle.active:hover { background: #1d4ed8; }
+
+.notes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.notes-empty {
+  color: #57606a;
+  font-size: 12px;
+}
+
+.note-row {
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.note-row-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.note-host {
+  font-weight: 600;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.note-text {
+  color: #57606a;
+  font-size: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 48px;
+  overflow: hidden;
+}
+
+.note-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.note-actions .btn {
+  padding: 3px 8px;
+  font-size: 12px;
+}
+
+.btn.danger {
+  color: #b42318;
+  border-color: #f3b4ae;
+  background: #fff5f4;
+}
+.btn.danger:hover { background: #fde8e6; }

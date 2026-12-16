@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Lens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="app-title">Page Lens</h1>
+    <span id="domain" class="domain"></span>
+  </header>
+
+  <div id="status" class="status hidden"></div>
+
+  <section id="stats-section" class="section hidden">
+    <div class="stats">
+      <span class="stat-label">Слов</span>
+      <span class="stat-value" id="stat-words">—</span>
+      <span class="stat-label">Время чтения, мин</span>
+      <span class="stat-value" id="stat-reading">—</span>
+      <span class="stat-label">Заголовки H1–H3</span>
+      <span class="stat-value" id="stat-headings">—</span>
+      <span class="stat-label">Ссылки (внешние)</span>
+      <span class="stat-value" id="stat-links">—</span>
+      <span class="stat-label">Картинки без alt</span>
+      <span class="stat-value" id="stat-images">—</span>
+    </div>
+  </section>
+
+  <section id="controls-section" class="section hidden">
+    <div class="controls">
+      <button type="button" class="btn" id="btn-widget">Скрыть виджет</button>
+      <button type="button" class="btn toggle" id="btn-headings">Подсветить заголовки</button>
+      <button type="button" class="btn toggle" id="btn-images">Подсветить img без alt</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Сохранённые заметки</h2>
+    <div id="notes" class="notes"></div>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>
